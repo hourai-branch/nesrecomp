@@ -946,7 +946,7 @@ void nesrecomp_runner_run(int argc, char *argv[]) {
         win_flags |= SDL_WINDOW_RESIZABLE;
         s_window = SDL_CreateWindow(window_title,
             SDL_WINDOWPOS_CENTERED, SDL_WINDOWPOS_CENTERED,
-            g_render_width * 3, 720,
+            g_render_width, 240,
             win_flags);
     }
     if (!s_window) {
