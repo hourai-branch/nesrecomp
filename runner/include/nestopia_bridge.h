@@ -2,6 +2,7 @@
  * nestopia_bridge.h — Nestopia libretro core bridge for NES recomp
  */
 #pragma once
+#include <stddef.h>
 #include <stdint.h>
 
 #ifdef __cplusplus
